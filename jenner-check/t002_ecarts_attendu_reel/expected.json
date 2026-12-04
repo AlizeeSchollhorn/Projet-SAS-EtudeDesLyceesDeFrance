@@ -1,0 +1,23 @@
+{
+  "_captured_at": "2026-12-04T17:07:14.149118Z",
+  "_captured_run_id": "r_2fa7329991de45c8918b8a9cd10d49fa",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Table WORK.ECARTS created, with 11 rows and 55 columns.",
+    "NOTE: Table WORK.ECARTS_GENERAL created, with 10 rows and 19 columns."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "Variable code_etablissement already exists on file WORK.ECARTS_REUSSITE.",
+      "Variable code_etablissement already exists on file WORK.ECARTS_MENTION.",
+      "Variable code_etablissement already exists on file WORK.ECARTS.",
+      "Variable code_etablissement already exists on file WORK.ECARTS_GENERAL."
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_ecarts_attendu_reel",
+  "source_file": "CodeSAS.sas",
+  "source_blob_sha": "47c948263cb37832e9092d5817bca0a1f165e0c2",
+  "source_commit": "cedf4356020c5ab6d8000d6628b0739df7f6c1e8",
+  "notes": "Gap between observed and expected success/honours rates per school for 2019 (lines 210-446: per-series SQL extracts and joins). bdd2 replaced by 28 mock rows with the REUSSITE.csv column names; PROC EXPORT left out."
+}

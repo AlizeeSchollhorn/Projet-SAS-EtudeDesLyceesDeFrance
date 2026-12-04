@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-04T17:07:14.148756Z",
+  "_captured_run_id": "r_4ef336fdebc34a4ebc6fafe167a982f2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table WORK.BDDGROUPREUSSITE created, with 3 rows and 3 columns.",
+    "NOTE: The data set WORK.BDDTRANSPOSEMENTION has 6 observations and 3 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
